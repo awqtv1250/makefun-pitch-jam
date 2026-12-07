@@ -1,0 +1,4 @@
+Echo Cartographer
+Hook: You map a dungeon by shouting, and the walls answer back in a voice that lies a little more each time.
+Core loop: Shout to reveal the next room, dodge what the echo invents, and grab the treasure before the map rewrites itself.
+Why replay: Every shout seeds a new layout, a new liar, and a new shortcut, so no two runs ever sound the same.
